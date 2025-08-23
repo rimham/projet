@@ -1,16 +1,21 @@
 
+/* Animation flottante */
 @keyframes float {
   0%   { transform: translateY(0px); }
   50%  { transform: translateY(-8px); }
   100% { transform: translateY(0px); }
 }
-.float-slow { animation: float 6s ease-in-out infinite; }
 
-.soft-shadow { box-shadow: 0 10px 30px rgba(16, 24, 40, 0.10); }
+.float-slow { 
+  animation: float 6s ease-in-out infinite; 
+}
 
-.title-serif { font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif; }
+/* Ombre douce réutilisable */
+.soft-shadow { 
+  box-shadow: 0 10px 30px rgba(16, 24, 40, 0.10); 
+}
 
-
-:host {
-  display: block;
+/* Typo serif */
+.title-serif { 
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif; 
 }

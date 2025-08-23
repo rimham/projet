@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { trigger, transition, style, animate } from '@angular/animations';
 
 @Component({
-  selector: 'app-hero',
+  selector: 'app-hero-section',
   standalone: true,
   templateUrl: './hero.component.html',
   styleUrls: ['./hero.component.css'] 
